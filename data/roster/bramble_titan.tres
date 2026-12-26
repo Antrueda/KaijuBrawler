@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="KaijuSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/kaiju_species.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+species_id = &"bramble_titan"
+monster_name = "Bramble Titan"
+archetype = "Bio Tank"
+base_weight = 135.0
+walk_speed = 8.5
+jump_velocity = 12.0
+air_control = 0.55
+portrait_path = "res://assets/ui/portrait_bramble_titan.png"
+unlocked_by_default = true
+primary_color = Color(0.2, 0.9, 0.3, 1)

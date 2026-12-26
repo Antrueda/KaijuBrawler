@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="KaijuSpecies" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/data/kaiju_species.gd" id="1_script"]
+
+[resource]
+script = ExtResource("1_script")
+species_id = &"mecha_kong"
+monster_name = "Mecha-Kong"
+archetype = "Electric Grappler"
+base_weight = 115.0
+walk_speed = 10.5
+jump_velocity = 13.5
+air_control = 0.68
+portrait_path = "res://assets/ui/portrait_mecha_kong.png"
+unlocked_by_default = true
+primary_color = Color(0.15, 0.65, 1, 1)
