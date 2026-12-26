@@ -1,0 +1,46 @@
+# Git Ignore - Kaiju Brawler
+
+# Godot Temp Files & Logs
+*.bak
+*.tmp
+*.godot_*
+temp/
+*.log
+*.swp
+*.swo
+*~
+
+# IDE Specific
+.vscode/
+.idea/
+*.user
+.DS_Store
+
+# Godot Resources (if needed - Godot can handle .tres)
+# Uncomment if you want to exclude resource files:
+# *.tres
+# *.tscn
+
+# Node Modules / Dependencies (if used externally)
+node_modules/
+vendor/
+
+# Build outputs
+build/
+dist/
+
+# Asset cache directories
+.cache/
+
+# Backup folders for assets and scenes
+backup/
+saved_scenes/
+
+# Test data
+data_tests/
+
+# Logs from testing
+test-logs/
+coverage/
+.svn/
+.mypyc/

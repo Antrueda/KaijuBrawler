@@ -2,9 +2,11 @@ config_version=5
 
 [application]
 
-config/name="KaijuBrawler"
+config/name="Kaiju Brawler"
+author="Antrueda"
 run/main_scene="res://scenes/arena/test_arena.tscn"
 config/features=PackedStringArray("4.3", "Forward Plus")
+license="All Rights Reserved"
 
 [autoload]
 
